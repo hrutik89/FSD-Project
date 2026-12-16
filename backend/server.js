@@ -17,7 +17,7 @@ const { protect } = require("./middleware/authMiddleware");
 const app = express();
 app.disable("x-powered-by");
 app.use(helmet());
-const allowedOrigins = (process.env.FRONTEND_URL || "http://localhost:5173").split(",").map(x => x.trim());
+const allowedOrigins = (process.env.FRONTEND_URL || ["http://localhost:5173","https://fsd-project-sable.vercel.app"]).split(",").map(x => x.trim());
 app.use(cors({ origin: (origin, callback) => !origin || allowedOrigins.includes(origin) || process.env.NODE_ENV !== "production" ? callback(null, true) : callback(new Error("Origin not allowed")), credentials: true }));
 app.use(express.json({ limit: "1mb" }));
 

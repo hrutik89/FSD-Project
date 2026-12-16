@@ -1,0 +1,24 @@
+SMARTATTEND RURAL — FINAL CONSOLIDATED UPGRADE NOTES
+
+What changed in this consolidated project:
+1. Reorganized the flattened upload into executable frontend/ and backend/ project structures.
+2. Backend server startup routes now mount after app middleware and use correct paths.
+3. Admin-only User Management: create Headmaster, approve/decline teachers, activate/deactivate accounts, reset passwords.
+4. Headmaster initial password and Admin temporary password require password change.
+5. Teacher registration remains pending approval; declined registrations are blocked from login.
+6. Admin/Headmaster student and class management; Teacher read-only students and assigned-class-only class listing.
+7. Teacher analytics and dashboard attendance data are scoped to assigned classes.
+8. Attendance corrections require a reason; changes are logged in AttendanceAudit.
+9. Attendance day workflow supports Draft, Submitted, Locked via AttendanceSession; complete class attendance is required before submission.
+10. Admin can lock/unlock. Headmaster can lock submitted attendance only if enabled by Admin; Headmaster cannot unlock.
+11. Attendance duplicate index and friendly duplicate responses retained.
+12. UI navigation/route guards and role-aware student management controls updated.
+13. Responsive workflow/status styling added.
+14. Backend package manifest, frontend package manifest, env example, README and gitignore included.
+
+VERIFICATION:
+- All backend JavaScript files passed `node --check`.
+- Frontend JS/JSX syntax was checked using the TypeScript parser; zero syntax errors.
+- Relative imports were scanned; zero missing relative imports.
+- `npm ci` did not complete in this environment (timed out), so Vite build/lint and live MongoDB/API integration are NOT verified.
+- Review backend/.env.example and create backend/.env before running. Never place real credentials in the ZIP.

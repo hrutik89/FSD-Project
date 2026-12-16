@@ -1,0 +1,1 @@
+const mongoose=require("mongoose");const schema=new mongoose.Schema({class:{type:mongoose.Schema.Types.ObjectId,ref:"Class",required:true},date:{type:Date,required:true},lockedBy:{type:mongoose.Schema.Types.ObjectId,ref:"User",required:true}},{timestamps:true});schema.index({class:1,date:1},{unique:true});module.exports=mongoose.model("AttendanceLock",schema);

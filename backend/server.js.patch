@@ -1,0 +1,5 @@
+// Add these route imports and mounts to the existing backend/server.js.
+const userRoutes = require("./routes/userRoutes");
+const settingsRoutes = require("./routes/settingsRoutes");
+app.use("/api/users", protect, userRoutes);
+app.use("/api/settings", protect, settingsRoutes);

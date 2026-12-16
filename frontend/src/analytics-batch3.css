@@ -1,0 +1,2 @@
+/* Batch 3: Classes and Settings */
+.classes-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap}.classes-toolbar .students-search{flex:1;min-width:230px}.settings-permission-list{color:#52645a;line-height:1.9;padding-left:22px}.form-success{padding:11px 13px;border-radius:9px;background:#ecfdf3;color:#167347;border:1px solid #b7e4c7;margin:10px 0}.settings-note{line-height:1.65}

@@ -1,0 +1,61 @@
+/* SmartAttend Rural - Batch 4 UI cleanup */
+.batch4-settings .module-card,.batch4-users .module-card{margin-bottom:18px;}
+.batch4-settings .module-card h2,.batch4-users .module-card h2{display:flex;align-items:center;gap:9px;margin-bottom:12px;}
+.batch4-settings .module-card>p{margin-bottom:12px;}
+.batch4-permissions{padding:24px;}
+.batch4-card-title{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:16px;}
+.batch4-card-title h2{margin-bottom:6px!important;}
+.batch4-card-title p{color:#7a8980;font-size:13px;line-height:1.55;}
+.batch4-admin-badge{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid #cfe7d7;background:#f0faf3;color:#187647;border-radius:999px;padding:7px 10px;font-size:11px;font-weight:700;}
+.batch4-permission-list{border:1px solid #e7eee9;border-radius:13px;overflow:hidden;margin:14px 0 18px;}
+.batch4-permission-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 18px;background:#fff;border-bottom:1px solid #edf2ee;}
+.batch4-permission-row:last-child{border-bottom:0;}
+.batch4-permission-copy{display:flex;flex-direction:column;gap:4px;min-width:0;}
+.batch4-permission-copy strong{color:#31483a;font-size:13px;font-weight:700;line-height:1.45;}
+.batch4-permission-copy span{color:#829087;font-size:12px;line-height:1.45;}
+.batch4-switch{position:relative;display:inline-block;width:46px;height:26px;flex-shrink:0;cursor:pointer;}
+.batch4-switch input{opacity:0;width:0;height:0;position:absolute;}
+.batch4-switch-slider{position:absolute;inset:0;border-radius:999px;background:#d8e2db;transition:.2s;box-shadow:inset 0 0 0 1px rgba(30,60,40,.05);}
+.batch4-switch-slider:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:#fff;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.16);transition:.2s;}
+.batch4-switch input:checked+.batch4-switch-slider{background:#16834a;}
+.batch4-switch input:checked+.batch4-switch-slider:before{transform:translateX(20px);}
+.batch4-switch input:focus-visible+.batch4-switch-slider{outline:3px solid rgba(22,131,74,.22);outline-offset:2px;}
+.batch4-save{min-width:165px;}
+.batch4-password-card .data-form-grid{margin-top:14px;}
+.batch4-password-card .data-form-grid button{align-self:end;min-height:42px;}
+.batch4-users .data-form-grid{align-items:end;}
+.batch4-users .data-form-grid label{display:flex;flex-direction:column;gap:7px;color:#647168;font-size:12px;font-weight:600;}
+.batch4-users .data-form-grid input{min-height:40px;border:1px solid #dce7df;border-radius:9px;padding:10px 12px;color:#26352c;background:#fff;font:inherit;transition:border .15s,box-shadow .15s;}
+.batch4-users .data-form-grid input:focus{outline:none;border-color:#16834a;box-shadow:0 0 0 3px rgba(22,131,74,.1);}
+.batch4-users .data-form-grid .form-actions{align-self:end;}
+.batch4-users .primary-button,.batch4-settings .primary-button{min-height:40px;}
+.batch4-staff-table .data-table{min-width:760px;}
+.batch4-staff-table .data-table th{font-weight:700;}
+.batch4-staff-table .data-table td{font-size:12px;}
+.batch4-actions{display:flex;flex-wrap:wrap;gap:7px;min-width:235px;}
+.batch4-action{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 10px;border:1px solid transparent;border-radius:8px;font-size:11px;font-weight:700;white-space:nowrap;transition:.15s;}
+.batch4-action.approve{color:#187647;background:#effaf3;border-color:#cce8d4;}
+.batch4-action.approve:hover{background:#e2f5e8;}
+.batch4-action.danger{color:#b42318;background:#fff2f1;border-color:#f4d1ce;}
+.batch4-action.danger:hover{background:#ffe7e4;}
+.batch4-action.activate{color:#187647;background:#effaf3;border-color:#cce8d4;}
+.batch4-action.reset{color:#526158;background:#f7faf8;border-color:#e1e9e3;}
+.batch4-action.reset:hover{background:#eef5f0;color:#187647;}
+.batch4-temp-password{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-color:#b8dfc5!important;background:#f3fbf5!important;}
+.batch4-temp-password code{display:block;padding:9px 12px;border-radius:8px;background:#fff;border:1px solid #dce9df;color:#235537;overflow-wrap:anywhere;}
+.batch4-temp-password button{margin-left:auto;}
+.batch4-login-links{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;margin:16px 0 0;font-size:12px;line-height:1.5;color:#77847b;}
+.batch4-register-link{display:inline-flex;justify-content:center;align-items:center;text-decoration:none!important;font-weight:700;color:#16834a!important;background:#f0faf3;border:1px solid #cce8d4;border-radius:9px;padding:10px 15px;transition:.15s;}
+.batch4-register-link:hover{background:#e3f5e8;border-color:#a9d8b8;}
+.batch4-login-links span{max-width:300px;}
+.batch4-register-card form{gap:12px;}
+.batch4-register-card form>div{display:flex;flex-direction:column;gap:6px;}
+.batch4-register-card label{font-size:12px;font-weight:600;color:#59685e;}
+.batch4-register-card input{width:100%;border:1px solid #dce7df;border-radius:9px;padding:11px 12px;background:#fff;color:#26352c;font:inherit;outline:none;}
+.batch4-register-card input:focus{border-color:#16834a;box-shadow:0 0 0 3px rgba(22,131,74,.1);}
+.batch4-register-back{text-align:center;margin-top:16px;font-size:13px;}
+.batch4-register-back a{color:#16834a;text-decoration:none;font-weight:600;}
+.batch4-register-back a:hover{text-decoration:underline;}
+@media(max-width:900px){.batch4-card-title{flex-direction:column;}.batch4-admin-badge{align-self:flex-start;}.batch4-permission-row{padding:13px;gap:12px;}.batch4-actions{min-width:220px;}}
+@media(max-width:620px){.batch4-settings .module-card,.batch4-users .module-card{padding:17px;}.batch4-permission-row{align-items:flex-start;}.batch4-permission-copy{max-width:calc(100% - 60px);}.batch4-temp-password{align-items:flex-start;flex-direction:column;}.batch4-temp-password button{margin-left:0;}.batch4-users .data-form-grid{grid-template-columns:1fr;}.batch4-login-links{font-size:11px;}}
+.workflow-pill{display:inline-flex;align-items:center;border-radius:999px;padding:6px 12px;font-weight:700;font-size:12px;letter-spacing:.02em;background:#eef2f7;color:#334155}.workflow-draft{background:#fff7ed;color:#9a3412}.workflow-submitted{background:#eff6ff;color:#1d4ed8}.workflow-locked{background:#ecfdf5;color:#047857}.attendance-toolbar{gap:12px;flex-wrap:wrap}.batch4-actions{min-width:260px}.batch4-actions button{white-space:nowrap}.batch4-permission-row{gap:16px}.batch4-permission-copy{min-width:0}.batch4-permission-copy strong{display:block;line-height:1.4}.batch4-permission-copy span{display:block;line-height:1.45;margin-top:4px}@media(max-width:760px){.data-table-wrap{overflow-x:auto}.data-table{min-width:680px}.attendance-controls{flex-direction:column;align-items:stretch}.attendance-submit{position:sticky;bottom:8px;background:var(--surface,#fff);padding:12px;border-radius:12px;box-shadow:0 6px 24px #0001}.user-actions{display:flex;flex-wrap:wrap;gap:6px}.batch4-permission-row{align-items:center}}
